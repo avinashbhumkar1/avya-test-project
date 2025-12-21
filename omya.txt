@@ -1,10 +1,10 @@
 import random
 
-number = random.randint(1, 10)
+number = random.randint(0, 5)
 guess = None
 
 print("🎮 Welcome to Number Guessing Game!")
-print("Guess a number between 1 and 10")
+print("Guess a number between 0 and 5")
 
 while guess != number:
     guess = int(input("Enter your guess: "))
@@ -15,3 +15,4 @@ while guess != number:
         print("Too high 😮")
     else:
         print("🎉 Congratulations! You guessed it right!")
+
